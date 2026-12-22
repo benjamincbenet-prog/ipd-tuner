@@ -6,7 +6,8 @@ WebXR app for Quest 3 that finds your sharpest lens spacing: four rounds from al
     npm run build   # writes dist/
     npm test        # logic tests, plus a run on an emulated Quest 3 (needs Playwright)
 
-Serve `dist/` over HTTPS and open it in Quest Browser. For local development, connect by USB, run
+Every push to `main` publishes `dist/` to GitHub Pages (Settings > Pages > Source must be "GitHub Actions").
+Open that address in Quest Browser. For local development, connect by USB, run
 `npx serve dist -l 8080` and `adb reverse tcp:8080 tcp:8080`, then open `http://localhost:8080` on the headset.
 
 Lens spacing is the distance between the left and right WebXR view positions. If that value does not move
