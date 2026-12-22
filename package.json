@@ -1,0 +1,24 @@
+{
+  "name": "ipd-tuner",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "npm run build && node --test test/fit.test.js && node test/e2e.cjs live && node test/e2e.cjs manual",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "iwer": "^2.9.2"
+  },
+  "type": "module",
+  "private": true
+}
